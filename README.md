@@ -136,6 +136,8 @@ uvicorn app:app --port 8000
 
 Open `index.html` in your browser. It talks to `http://127.0.0.1:8000`, so the backend must be running on port 8000.
 
+Open `index.html` directly in your browser (double-click the file). The link printed by Uvicorn is only the API, so opening it will not show the app.
+
 ### API
 
 | Endpoint | Body | Purpose |
