@@ -1,0 +1,6 @@
+.env
+__pycache__/
+.vscode/
+*.bak
+fix_*.py
+prepare_repo.py
